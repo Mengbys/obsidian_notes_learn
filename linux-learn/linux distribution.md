@@ -1,0 +1,20 @@
+# Linux Distribution
+
+## Unix派生图
+
+```mermaid
+graph LR
+UNIX --> BSD
+BSD --> FREEBSD
+FREEBSD --> PLAYSTATION
+FREEBSD --> SWITCH
+BSD --> DARWIN --> MACOS
+DARWIN --> IOS
+BSD --> OPENBSD
+
+UNIX --> LINUX
+LINUX --> DEBIAN --> UBUNTU
+LINUX --> ARCH
+LINUX --> REDHAT --> FEDORA
+
+```
